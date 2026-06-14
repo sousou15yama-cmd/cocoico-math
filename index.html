@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COCOiCO ｜ 今日何食べる？を楽しくするアプリ</title>
+<style>
+  :root{--bg1:#fff6ec;--bg2:#ffe9d2;--ink:#3a2a1c;--muted:#9b8472;--gold:#ff9d2e;--gold-d:#f4781f;--rose:#ff6a6a;--violet:#7a5cc8;--line:#efe2d2;--shadow:0 10px 28px rgba(214,128,46,.16);--shadow-sm:0 4px 14px rgba(214,128,46,.10)}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI",sans-serif;color:var(--ink);
+    background:radial-gradient(900px 460px at 0% -10%,#ffd9a8 0%,transparent 60%),radial-gradient(820px 420px at 120% 0%,#ffc9c9 0%,transparent 55%),linear-gradient(165deg,var(--bg1),var(--bg2));min-height:100vh;-webkit-font-smoothing:antialiased}
+  svg{display:block}
+  .wrap{max-width:620px;margin:0 auto;padding:30px 18px 70px}
+  .top{display:flex;align-items:center;gap:10px;padding:4px 2px 6px}
+  .logo{font-weight:900;font-size:30px;letter-spacing:.5px;background:linear-gradient(90deg,var(--gold-d),var(--rose));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .badge{margin-left:auto;font-size:12px;font-weight:800;color:var(--muted);background:#fff;border:1px solid var(--line);padding:7px 12px;border-radius:999px}
+  .hero{background:linear-gradient(135deg,#fff,#fff7ee);border:1px solid var(--line);border-radius:26px;padding:24px;box-shadow:var(--shadow);margin-top:12px;position:relative;overflow:hidden}
+  .hero .glow{position:absolute;right:-40px;top:-40px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,rgba(255,157,46,.22),transparent 70%)}
+  .hero h1{margin:0 0 8px;font-size:24px;line-height:1.35}
+  .hero p{margin:0;color:#6f5d4d;font-size:14px;line-height:1.75}
+  .hero .sub{margin-top:12px;font-size:12.5px;color:var(--muted);font-weight:800}
+  .label{font-size:12px;font-weight:900;color:var(--muted);letter-spacing:.1em;margin:26px 4px 12px;text-transform:uppercase}
+  .steps{display:flex;flex-direction:column;gap:14px}
+  .step{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px 18px;box-shadow:var(--shadow-sm);transition:.16s;position:relative;overflow:hidden}
+  .step:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+  .step .row{display:flex;align-items:center;gap:14px}
+  .step .num{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:19px;flex:0 0 auto}
+  .s1 .num{background:linear-gradient(135deg,var(--gold),var(--gold-d))}
+  .s2 .num{background:linear-gradient(135deg,#f4781f,var(--rose))}
+  .s3 .num{background:linear-gradient(135deg,var(--violet),var(--rose))}
+  .step h2{margin:0;font-size:17px}
+  .step .tag{font-size:11.5px;font-weight:800;color:var(--muted);margin-top:2px}
+  .step .arrow{margin-left:auto;color:var(--gold-d);flex:0 0 auto}
+  .step .arrow svg{width:22px;height:22px;stroke:var(--gold-d)}
+  .step p{margin:12px 0 0;font-size:13px;line-height:1.65;color:#6f5d4d}
+  .step .feats{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+  .feat{font-size:11px;font-weight:800;color:var(--gold-d);background:#fff4e8;border-radius:8px;padding:5px 9px}
+  .s3 .feat{color:var(--violet);background:#f1ecfb}
+  .note{margin-top:24px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:var(--shadow-sm);font-size:12.5px;color:#6f5d4d;line-height:1.8}
+  .note b{color:var(--ink)}
+  .note .doc{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-weight:800;color:var(--gold-d);text-decoration:none}
+  footer{text-align:center;color:var(--muted);font-size:11.5px;margin-top:26px;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><div class="logo">COCOiCO</div><div class="badge">吉祥寺・大学生のごはん</div></div>
+
+  <div class="hero">
+    <div class="glow"></div>
+    <h1>今日何食べる？を楽しくするアプリ<br>〜もう「何でもいい」とは言わせない〜</h1>
+    <p>気分をえらぶだけで、ピッタリの一軒が見つかる飲食店レコメンド。基本の診断から、みんなの記録、AIチャットまで——3ステップで進化します。</p>
+    <div class="sub">📐 学んだ数学を“裏方”のエンジンとして実装（解説は下のドキュメント）</div>
+  </div>
+
+  <div class="label">3つのステップ</div>
+  <div class="steps">
+    <a class="step s1" href="step1.html">
+      <div class="row"><div class="num">1</div><div><h2>診断レコメンド</h2><div class="tag">気分から最適な一軒を</div></div><div class="arrow">›</div></div>
+      <p>「あっさり／がっつり」「過ごし方」「ジャンル・予算・待ち時間」をえらぶと、お気に入りから今にピッタリの店を提案。食後のカフェ提案や、おまかせも。</p>
+      <div class="feats"><span class="feat">重み付き最適化</span><span class="feat">条件しぼりこみ</span><span class="feat">食後カフェ</span></div>
+    </a>
+    <a class="step s2" href="step2.html">
+      <div class="row"><div class="num">2</div><div><h2>みんなで育てる</h2><div class="tag">記録・評価・共有DB</div></div><div class="arrow">›</div></div>
+      <p>Step1に「みんなの評価」と「あなたの記録」を上乗せ。今日の気分予報、回るルーレット、満足度グラフ。ログインして新しいお店を追加すると、みんなのDBに共有されます。</p>
+      <div class="feats"><span class="feat">気分予報</span><span class="feat">ルーレット</span><span class="feat">ログイン＆お店追加</span></div>
+    </a>
+    <a class="step s3" href="step3.html">
+      <div class="row"><div class="num">3</div><div><h2>AIコンシェルジュ</h2><div class="tag">話しかけるだけで提案</div></div><div class="arrow">›</div></div>
+      <p>「彼女と少し贅沢に」などと話しかける／入力するだけで、AIがピッタリの店を選んで理由を教えてくれる完成版。Step1・2の全機能入り。</p>
+      <div class="feats"><span class="feat">AIチャット</span><span class="feat">相性スコア</span><span class="feat">学習する提案</span></div>
+    </a>
+  </div>
+
+  <div class="note">
+    📱 スマホでの利用を想定しています（縦長レイアウト）。<br>
+    <b>※ Step2・3はログイン／AIでサーバ通信を行うため、httpで開いてください</b>（ファイルを直接開くと一部機能が動きません）。<br>
+    <a class="doc" href="数学の使いどころ.md">📐 数学の使いどころ（解説ドキュメント）を読む →</a>
+  </div>
+
+  <footer>COCOiCO ・ 東進AIスクール 課題制作<br>Powered by Cloudflare Workers ＋ Gemini</footer>
+</div>
+</body>
+</html>
